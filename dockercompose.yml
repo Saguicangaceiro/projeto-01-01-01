@@ -1,0 +1,10 @@
+services:
+  app:
+    build: .
+    container_name: ramais_app_novo
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./instance:/app/instance
+      - ./lista_ramais.txt:/app/lista_ramais.txt  # Mapeia a lista para importação automática
+    restart: always

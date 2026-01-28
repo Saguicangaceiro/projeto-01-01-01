@@ -1,0 +1,32 @@
+# --- Python (Arquivos compilados e cache) ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Ambientes Virtuais (Para não subir a pasta venv gigante) ---
+venv/
+.venv/
+env/
+.env
+
+# --- Streamlit (Configurações locais e Segredos) ---
+# Ignora segredos locais (senhas), mas mantém o config.toml se existir
+.streamlit/secrets.toml
+
+# --- Banco de Dados e Instância ---
+# Ignora a pasta onde o SQLite cria o banco de dados
+instance/
+*.db
+*.sqlite3
+
+# --- Docker (Arquivos temporários ou overrides) ---
+docker-compose.override.yml
+
+# --- IDEs e Sistema Operacional (Arquivos de configuração do editor) ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Logs e Dados Temporários ---
+*.log
