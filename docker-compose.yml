@@ -1,0 +1,10 @@
+services:
+  app-reflex:
+    build: .
+    container_name: ramais_reflex_app
+    ports:
+      - "3000:3000" # Porta de Acesso no Navegador
+      - "8000:8000" # Porta da API (Backend)
+    volumes:
+      - .:/app      # Sincroniza seus arquivos locais com o container
+    restart: always
